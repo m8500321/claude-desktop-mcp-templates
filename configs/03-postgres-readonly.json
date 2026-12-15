@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "postgres-readonly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://readonly_user:REPLACE_WITH_ENV_PASSWORD@localhost:5432/analytics_staging?options=-c%20default_transaction_read_only%3Don"
+      ]
+    }
+  }
+}
