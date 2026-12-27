@@ -1,8 +1,12 @@
 # claude-desktop-mcp-templates
 
-Production-hardened **Claude Desktop (19.x)** & **Claude Code (2.1.x)** configuration templates, least-privilege `PreToolUse` security hooks, structured **Cowork** `TASK_BRIEF.md` playbooks, and a zero-dependency Python validator CLI.
+[![CI](https://github.com/m8500321/claude-desktop-mcp-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/m8500321/claude-desktop-mcp-templates/actions/workflows/ci.yml)
+[![Live Validator](https://img.shields.io/badge/Live_Validator-GitHub_Pages-38bdf8.svg)](https://m8500321.github.io/claude-desktop-mcp-templates/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **中文导览**：本仓库整理了面向 **Claude Desktop 19.x** 与 **Claude Code 2.1.x** 的 6 套最小权限 `claude_desktop_config.json` 模板、防 `.env`/高危命令泄密的 `PreToolUse` 钩子脚本、4 套 Cowork 目录隔离任务书，以及零依赖 Python 配置静态校验工具（检测 UTF-8 BOM、尾随逗号、Windows 反斜杠转义、明文密钥与根目录越权挂载）。
+Production-hardened **Claude Desktop (`20.3155.1` / `19.x`)** & **Claude Code (`2.1.358+`)** configuration templates (Claude Opus 5.6 / Sonnet 5.6 ready), least-privilege `PreToolUse` security hooks, structured **Cowork** `TASK_BRIEF.md` playbooks, an **[offline browser validator](https://m8500321.github.io/claude-desktop-mcp-templates/)**, and a zero-dependency Python CLI.
+
+> **中文导览**：本仓库整理了面向 **Claude Desktop 20.x（20.3155.1）** 与 **Claude Code 2.1.358+（支持 Opus 5.6 / Sonnet 5.6）** 的 7 套最小权限 `claude_desktop_config.json` 模板、防 `.env`/高危命令泄密的 `PreToolUse` 钩子脚本、4 套 Cowork 目录隔离任务书，以及 **[在线浏览器校验台](https://m8500321.github.io/claude-desktop-mcp-templates/)** 与零依赖 Python 静态校验 CLI。
 
 ---
 
@@ -88,17 +92,19 @@ pytest -q
 | `configs/04-github-and-fetch.json` | `github`, `fetch` | Issue triage, PR summaries, and technical documentation lookup |
 | `configs/05-playwright-dev.json` | `playwright`, `filesystem` | Local frontend UI verification, DOM inspection, and visual QA |
 | `configs/06-research-academic.json` | `filesystem`, `fetch`, `memory` | Multi-PDF literature review with structured note persistence |
+| `configs/07-claude-56-code-dev.json` | `filesystem`, `fetch` | Minimal-surface Claude Opus 5.6 / Sonnet 5.6 project coding workspace |
 
 ---
 
-## Interactive Web Tools & Reference Guides
+## Interactive Web Tools, 5.6 Guides & Sister MIT Repos
 
-Prefer generating configs visually or triaging desktop MCP logs in the browser?
-
-- **Visual MCP Config Generator**: [cchello.com/tools/mcp-config-generator](https://cchello.com/tools/mcp-config-generator/)
-- **Cowork Task Brief Builder**: [cchello.com/tools/cowork-task-builder](https://cchello.com/tools/cowork-task-builder/)
-- **Claude Code 5-Layer Permission & OS Sandbox Architecture Guide**: [open-claudecode.com/guides/claude-code-permissions-and-sandbox](https://open-claudecode.com/guides/claude-code-permissions-and-sandbox/)
-- **Desktop MCP Log Triage & `.mcpb` Diagnostics**: [claudeu.com/tools/mcp-log-triage](https://claudeu.com/tools/mcp-log-triage/)
+- **Offline Browser MCP Validator (GitHub Pages)**: [m8500321.github.io/claude-desktop-mcp-templates](https://m8500321.github.io/claude-desktop-mcp-templates/)
+- **Visual MCP Config Generator**: [cchello.com/tools/mcp-config-generator](https://cchello.com/tools/mcp-config-generator/?utm_source=github&utm_medium=oss&utm_campaign=mcp_templates&utm_content=readme_mcp_gen)
+- **Cowork Task Brief Builder**: [cchello.com/tools/cowork-task-builder](https://cchello.com/tools/cowork-task-builder/?utm_source=github&utm_medium=oss&utm_campaign=mcp_templates&utm_content=readme_cowork)
+- **Claude Opus 5.6 & Sonnet 5.6 + Desktop 20.3155.1 Guide**: [cchello.com/docs/claude-opus-5-6-sonnet-5-6](https://cchello.com/docs/claude-opus-5-6-sonnet-5-6?utm_source=github&utm_medium=oss&utm_campaign=mcp_templates&utm_content=readme_56_guide)
+- **Claude Code 5-Layer Permission & OS Sandbox Architecture Guide**: [open-claudecode.com/guides/claude-code-permissions-and-sandbox](https://open-claudecode.com/guides/claude-code-permissions-and-sandbox/?utm_source=github&utm_medium=oss&utm_campaign=mcp_templates&utm_content=readme_sandbox)
+- **Desktop MCP Log Triage & `.mcpb` Diagnostics**: [claudeu.com/tools/mcp-log-triage](https://claudeu.com/tools/mcp-log-triage/?utm_source=github&utm_medium=oss&utm_campaign=mcp_templates&utm_content=readme_triage)
+- **Sister MIT Repos**: [`claude-5-6-toolkit`](https://github.com/m8500321/claude-5-6-toolkit) · [`agent-skills-zh`](https://github.com/m8500321/agent-skills-zh) · [`claude-desktop-cn-toolkit`](https://github.com/m8500321/claude-desktop-cn-toolkit)
 
 ---
 

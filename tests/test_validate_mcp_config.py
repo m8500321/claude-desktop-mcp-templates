@@ -15,7 +15,7 @@ import validate_mcp_config  # noqa: E402
 
 def test_all_bundled_configs_pass_cleanly() -> None:
     config_files = sorted((ROOT / "configs").glob("*.json"))
-    assert len(config_files) == 6
+    assert len(config_files) == 7
     for cfg in config_files:
         findings = validate_mcp_config.validate_file(cfg)
         assert findings == [], f"Unexpected findings in {cfg.name}: {findings}"
